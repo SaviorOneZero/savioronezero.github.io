@@ -1,7 +1,8 @@
-# Legacy Slangback links
+# Legacy Sync33 app links
 
-This GitHub Pages site forwards old Slangback homepage, support, and privacy links to
-[slangback.sync33.com](https://slangback.sync33.com/).
+This GitHub Pages site forwards old app links to the matching homepage, support page, or privacy policy.
 
-The redirect pages are under `slangback-website/`. Each includes a direct link to
-its destination. GitHub Pages publishes these files from the root of `main`.
+- `slangback-website/` forwards to [Slangback](https://slangback.sync33.com/).
+- `textbound-adventures-site/` forwards to [Textbound Adventures](https://textbound-adventures.sync33.com/).
+
+Each redirect page includes a direct link to its destination. GitHub Pages publishes these files from the root of `main`.
